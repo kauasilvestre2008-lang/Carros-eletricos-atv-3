@@ -4,7 +4,7 @@ Projeto desenvolvido para a disciplina de **Linguagem de Script para Web**, do I
 
 **Aluno:** Kauã Silvestre Vilas Boas
 
-**Site:** https://kauasilvestre2008-lang.github.io/Carros-eletricos/  
+**Site:** https://kauasilvestre2008-lang.github.io/Carros-eletricos-atv-3/
 **Repositório:** https://github.com/kauasilvestre2008-lang/Carros-eletricos-atv-3
 
 
