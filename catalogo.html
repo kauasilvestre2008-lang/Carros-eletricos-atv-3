@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de carros elétricos e híbridos: busque e compare</title>
+  <meta name="description" content="Catálogo dinâmico de carros elétricos e híbridos vendidos no Brasil: busque por nome, filtre por categoria, ordene por preço ou autonomia e salve seus favoritos.">
+  <link rel="canonical" href="https://kauasilvestre2008-lang.github.io/Carros-eletricos/catalogo.html">
+  <meta name="theme-color" content="#2e7d32">
+
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Carros Elétricos">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Catálogo de carros elétricos e híbridos: busque e compare">
+  <meta property="og:description" content="Busque, filtre e ordene carros elétricos e híbridos e salve seus favoritos.">
+  <meta property="og:url" content="https://kauasilvestre2008-lang.github.io/Carros-eletricos/catalogo.html">
+  <meta property="og:image" content="https://kauasilvestre2008-lang.github.io/Carros-eletricos/images/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SUV elétrico azul BYD Song Plus ao lado do título Carros Elétricos">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Catálogo de carros elétricos e híbridos">
+  <meta name="twitter:description" content="Busque, filtre e ordene carros elétricos e híbridos e salve seus favoritos.">
+  <meta name="twitter:image" content="https://kauasilvestre2008-lang.github.io/Carros-eletricos/images/og-image.jpg">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/catalogo.js" defer></script>
+</head>
+<body>
+
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header>
+    <h1>Catálogo de carros</h1>
+    <p>Busque, filtre, ordene e salve seus favoritos</p>
+    <nav aria-label="Navegação principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="recarga-de-carro-eletrico.html">Recarga</a></li>
+        <li><a href="bateria-de-carro-eletrico.html">Bateria</a></li>
+        <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="layout">
+
+    <main id="conteudo" tabindex="-1">
+
+      <section aria-labelledby="titulo-filtros">
+        <h2 id="titulo-filtros">Filtros</h2>
+        <form id="filtros" class="controles" onsubmit="return false">
+          <p>
+            <label for="busca">Buscar por nome ou tag</label>
+            <input type="search" id="busca" name="busca" autocomplete="off" placeholder="Ex.: BYD, urbano">
+          </p>
+          <p>
+            <label for="categoria">Categoria</label>
+            <select id="categoria" name="categoria">
+              <option value="">Todas</option>
+            </select>
+          </p>
+          <p>
+            <label for="ordem">Ordenar por</label>
+            <select id="ordem" name="ordem">
+              <option value="nome">Nome (A–Z)</option>
+              <option value="preco-asc">Menor preço</option>
+              <option value="preco-desc">Maior preço</option>
+              <option value="autonomia-desc">Maior autonomia</option>
+            </select>
+          </p>
+          <p>
+            <input type="checkbox" id="so-favoritos" name="so-favoritos">
+            <label for="so-favoritos">Mostrar só favoritos</label>
+          </p>
+        </form>
+      </section>
+
+      <section aria-labelledby="titulo-resumo">
+        <h2 id="titulo-resumo">Resumo da seleção</h2>
+        <dl class="resumo" id="resumo">
+          <div><dt>Total de carros</dt><dd id="r-total">–</dd></div>
+          <div><dt>Preço médio</dt><dd id="r-media">–</dd></div>
+          <div><dt>Mais barato</dt><dd id="r-menor">–</dd></div>
+          <div><dt>Mais caro</dt><dd id="r-maior">–</dd></div>
+          <div><dt>Autonomia média</dt><dd id="r-autonomia">–</dd></div>
+        </dl>
+      </section>
+
+      <section aria-labelledby="titulo-lista">
+        <h2 id="titulo-lista">Carros</h2>
+        <p id="contador" class="contador" role="status" aria-live="polite">Carregando catálogo…</p>
+        <p id="erro" class="erro" role="alert" hidden></p>
+        <p id="vazio" class="vazio" hidden>Nenhum carro encontrado com esses filtros. Tente outra busca ou limpe os filtros.</p>
+        <div id="lista" class="grade-itens"></div>
+      </section>
+
+    </main>
+
+    <aside aria-labelledby="titulo-aside">
+      <h2 id="titulo-aside">Sobre os dados</h2>
+      <ul>
+        <li><strong>Tipos:</strong> BEV (elétrico a bateria), PHEV (híbrido plug-in) e HEV (híbrido).</li>
+        <li><strong>Autonomia:</strong> para PHEV, é a autonomia no modo elétrico; para HEV, é 0 (não recarrega na tomada).</li>
+        <li><strong>Preços e autonomias</strong> são aproximados e servem apenas para fins didáticos.</li>
+      </ul>
+      <h3>Links relacionados</h3>
+      <ul>
+        <li><a href="index.html#comparativo">Comparativo entre veículos eletrificados</a></li>
+        <li><a href="recarga-de-carro-eletrico.html">Recarga de carro elétrico</a></li>
+      </ul>
+    </aside>
+
+  </div>
+
+  <footer>
+    <address>
+      Autor: <strong>Kauã Silvestre Vilas Boas</strong><br>
+      IFTM – Campus Uberaba Parque Tecnológico<br>
+      Contato: <a href="mailto:seu.email@exemplo.com">seu.email@exemplo.com</a>
+    </address>
+    <p><small>Atividade 3 – Linguagem de Script para Web. Atualizado em <time datetime="2026-12-03">03/12/2026</time>.</small></p>
+  </footer>
+
+  <template id="tpl-carro">
+    <article class="item">
+      <h3 class="nome"></h3>
+      <p class="selo"></p>
+      <dl>
+        <div><dt>Categoria</dt><dd class="categoria"></dd></div>
+        <div><dt>Preço</dt><dd class="preco"></dd></div>
+        <div><dt>Autonomia</dt><dd class="autonomia"></dd></div>
+        <div><dt>Fabricante</dt><dd class="fabricante"></dd></div>
+        <div><dt>Disponibilidade</dt><dd class="disponivel"></dd></div>
+      </dl>
+      <ul class="tags"></ul>
+      <button type="button" class="fav" aria-pressed="false"></button>
+    </article>
+  </template>
+
+</body>
+</html>
