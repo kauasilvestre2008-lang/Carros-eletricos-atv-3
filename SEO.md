@@ -1,7 +1,8 @@
 # SEO.md – Melhorias de SEO do Site
 
 **Aluno:** Kauã Silvestre Vilas Boas  
-**Site:** https://kauasilvestre2008-lang.github.io/Carros-eletricos/  
+**Site:** https://kauasilvestre2008-lang.github.io/Carros-eletricos-atv-3/
+
 **Repositório:** https://github.com/kauasilvestre2008-lang/Carros-eletricos-atv-3
 
 ## 1. Palavras-chave utilizadas
