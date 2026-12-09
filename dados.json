@@ -1,0 +1,247 @@
+[
+  {
+    "id": 1,
+    "nome": "BYD Dolphin Mini",
+    "categoria": "Hatch",
+    "tipo": "BEV",
+    "preco": 115000,
+    "autonomia_km": 280,
+    "ativo": true,
+    "tags": [
+      "urbano",
+      "compacto",
+      "econômico"
+    ],
+    "origem": {
+      "fabricante": "BYD",
+      "pais": "China"
+    }
+  },
+  {
+    "id": 2,
+    "nome": "BYD Dolphin",
+    "categoria": "Hatch",
+    "tipo": "BEV",
+    "preco": 150000,
+    "autonomia_km": 291,
+    "ativo": true,
+    "tags": [
+      "urbano",
+      "recarga rápida"
+    ],
+    "origem": {
+      "fabricante": "BYD",
+      "pais": "China"
+    }
+  },
+  {
+    "id": 3,
+    "nome": "BYD Seal",
+    "categoria": "Sedã",
+    "tipo": "BEV",
+    "preco": 300000,
+    "autonomia_km": 372,
+    "ativo": true,
+    "tags": [
+      "esportivo",
+      "recarga rápida",
+      "tecnologia"
+    ],
+    "origem": {
+      "fabricante": "BYD",
+      "pais": "China"
+    }
+  },
+  {
+    "id": 4,
+    "nome": "BYD Song Plus",
+    "categoria": "SUV",
+    "tipo": "PHEV",
+    "preco": 270000,
+    "autonomia_km": 80,
+    "ativo": true,
+    "tags": [
+      "família",
+      "híbrido plug-in"
+    ],
+    "origem": {
+      "fabricante": "BYD",
+      "pais": "China"
+    }
+  },
+  {
+    "id": 5,
+    "nome": "BYD King",
+    "categoria": "Sedã",
+    "tipo": "PHEV",
+    "preco": 170000,
+    "autonomia_km": 50,
+    "ativo": true,
+    "tags": [
+      "híbrido plug-in",
+      "econômico"
+    ],
+    "origem": {
+      "fabricante": "BYD",
+      "pais": "China"
+    }
+  },
+  {
+    "id": 6,
+    "nome": "Renault Kwid E-Tech",
+    "categoria": "Hatch",
+    "tipo": "BEV",
+    "preco": 140000,
+    "autonomia_km": 298,
+    "ativo": true,
+    "tags": [
+      "urbano",
+      "compacto",
+      "econômico"
+    ],
+    "origem": {
+      "fabricante": "Renault",
+      "pais": "França"
+    }
+  },
+  {
+    "id": 7,
+    "nome": "Nissan Leaf",
+    "categoria": "Hatch",
+    "tipo": "BEV",
+    "preco": 250000,
+    "autonomia_km": 270,
+    "ativo": false,
+    "tags": [
+      "pioneiro",
+      "urbano"
+    ],
+    "origem": {
+      "fabricante": "Nissan",
+      "pais": "Japão"
+    }
+  },
+  {
+    "id": 8,
+    "nome": "Volvo EX30",
+    "categoria": "SUV",
+    "tipo": "BEV",
+    "preco": 270000,
+    "autonomia_km": 338,
+    "ativo": true,
+    "tags": [
+      "compacto",
+      "premium",
+      "tecnologia"
+    ],
+    "origem": {
+      "fabricante": "Volvo",
+      "pais": "Suécia"
+    }
+  },
+  {
+    "id": 9,
+    "nome": "GWM Ora 03",
+    "categoria": "Hatch",
+    "tipo": "BEV",
+    "preco": 150000,
+    "autonomia_km": 232,
+    "ativo": true,
+    "tags": [
+      "urbano",
+      "design retrô"
+    ],
+    "origem": {
+      "fabricante": "GWM",
+      "pais": "China"
+    }
+  },
+  {
+    "id": 10,
+    "nome": "Chevrolet Bolt EUV",
+    "categoria": "SUV",
+    "tipo": "BEV",
+    "preco": 300000,
+    "autonomia_km": 400,
+    "ativo": false,
+    "tags": [
+      "família",
+      "longa autonomia"
+    ],
+    "origem": {
+      "fabricante": "Chevrolet",
+      "pais": "Estados Unidos"
+    }
+  },
+  {
+    "id": 11,
+    "nome": "Peugeot e-208",
+    "categoria": "Hatch",
+    "tipo": "BEV",
+    "preco": 230000,
+    "autonomia_km": 300,
+    "ativo": true,
+    "tags": [
+      "urbano",
+      "esportivo"
+    ],
+    "origem": {
+      "fabricante": "Peugeot",
+      "pais": "França"
+    }
+  },
+  {
+    "id": 12,
+    "nome": "Toyota Corolla Cross Hybrid",
+    "categoria": "SUV",
+    "tipo": "HEV",
+    "preco": 245000,
+    "autonomia_km": 0,
+    "ativo": true,
+    "tags": [
+      "família",
+      "híbrido",
+      "econômico"
+    ],
+    "origem": {
+      "fabricante": "Toyota",
+      "pais": "Japão"
+    }
+  },
+  {
+    "id": 13,
+    "nome": "JAC E-JS1",
+    "categoria": "Hatch",
+    "tipo": "BEV",
+    "preco": 120000,
+    "autonomia_km": 170,
+    "ativo": true,
+    "tags": [
+      "urbano",
+      "compacto",
+      "econômico"
+    ],
+    "origem": {
+      "fabricante": "JAC",
+      "pais": "China"
+    }
+  },
+  {
+    "id": 14,
+    "nome": "Volvo XC40 Recharge",
+    "categoria": "SUV",
+    "tipo": "BEV",
+    "preco": 330000,
+    "autonomia_km": 418,
+    "ativo": true,
+    "tags": [
+      "premium",
+      "família",
+      "longa autonomia"
+    ],
+    "origem": {
+      "fabricante": "Volvo",
+      "pais": "Suécia"
+    }
+  }
+]
